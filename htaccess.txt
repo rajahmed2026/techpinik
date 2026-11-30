@@ -1,0 +1,251 @@
+# =============================================
+# TECH PINIK - MASTER .HTACCESS
+# ✅ Bengali Slug + Admin Invoice Short URL Fix
+# =============================================
+
+RewriteEngine On
+RewriteBase /
+
+# বাংলা URL সাপোর্টের জন্য
+Options +FollowSymLinks -MultiViews
+
+# =============================================
+# ⚡⚡⚡ ADMIN ORDERS — INVOICE SHORT URL FIX
+# এই রুলগুলো সবার আগে রাখতে হবে
+# =============================================
+
+# ⚡ Invoice — .php সহ (POS থেকে আসে এখান থেকে)
+RewriteRule ^admin/orders/invoice\.php$ admin/pages/orders/invoice.php [L,QSA]
+
+# ⚡ Detail — .php সহ
+RewriteRule ^admin/orders/detail\.php$ admin/pages/orders/detail.php [L,QSA]
+
+# ⚡ Index — .php সহ
+RewriteRule ^admin/orders/index\.php$ admin/pages/orders/index.php [L,QSA]
+
+# ⚡ Invoice by ID (clean URL)
+RewriteRule ^admin/orders/invoice/([0-9]+)/?$ admin/pages/orders/invoice.php?id=$1 [L,QSA]
+
+# ⚡ Invoice by Order Number
+RewriteRule ^admin/orders/invoice/([A-Za-z0-9\-]+)/?$ admin/pages/orders/invoice.php?order=$1 [L,QSA]
+
+# ⚡ Invoice no param
+RewriteRule ^admin/orders/invoice/?$ admin/pages/orders/invoice.php [L,QSA]
+
+# ⚡ Detail by ID
+RewriteRule ^admin/orders/detail/([0-9]+)/?$ admin/pages/orders/detail.php?id=$1 [L,QSA]
+RewriteRule ^admin/orders/detail/?$ admin/pages/orders/detail.php [L,QSA]
+
+# ⚡ Orders index
+RewriteRule ^admin/orders/index/?$ admin/pages/orders/index.php [L,QSA]
+RewriteRule ^admin/orders/?$ admin/pages/orders/index.php [L,QSA]
+
+# =============================================
+# ⚡⚡⚡ ADMIN POS
+# =============================================
+RewriteRule ^admin/pos/?$ admin/pages/pos/index.php [L,QSA]
+RewriteRule ^admin/pos/index/?$ admin/pages/pos/index.php [L,QSA]
+RewriteRule ^admin/pos/([a-zA-Z0-9_\-]+)/?$ admin/pages/pos/$1.php [L,QSA]
+
+# =============================================
+# ERROR
+# =============================================
+ErrorDocument 404 /404.php
+
+# =============================================
+# ⚡ LOGIN & ADMIN ROOT
+# =============================================
+RewriteRule ^login\.php$ /admin/login [R=301,L]
+RewriteRule ^login/?$ /admin/login [R=301,L]
+RewriteRule ^admin/?$ /admin/login [R=301,L]
+
+# =============================================
+# ⚡ PRODUCT DETAIL
+# =============================================
+RewriteRule ^detail/([^/]+)/?$ frontend/pages/product/detail.php?slug=$1 [L,QSA,NE]
+RewriteRule ^detail/([0-9]+)/([^/]+)/?$ frontend/pages/product/detail.php?id=$1&slug=$2 [L,QSA,NE]
+RewriteRule ^detail/([0-9]+)/?$ frontend/pages/product/detail.php?id=$1 [L,QSA]
+RewriteRule ^detail/?$ frontend/pages/product/detail.php [L,QSA]
+
+RewriteRule ^product/([^/]+)/?$ /detail/$1 [R=301,L,NE]
+RewriteRule ^product/([0-9]+)/([^/]+)/?$ /detail/$2 [R=301,L,NE]
+RewriteRule ^product/([0-9]+)/?$ /detail/$1 [R=301,L]
+
+# =============================================
+# ADMIN FAQ
+# =============================================
+RewriteRule ^admin/faq/?$ admin/pages/legal/faq.php [L,QSA]
+
+# =============================================
+# CATEGORY SHORT URLS
+# =============================================
+RewriteRule ^(audio-devices|watch|accessories|gaming|covers)/?$ frontend/categories/$1 [L,QSA]
+
+# =============================================
+# LEGAL PAGES
+# =============================================
+RewriteRule ^privacy-policy/?$ frontend/pages/legal/privacy-policy.php [L,QSA]
+RewriteRule ^refund-policy/?$ frontend/pages/legal/refund-policy.php [L,QSA]
+RewriteRule ^terms/?$ frontend/pages/legal/terms.php [L,QSA]
+RewriteRule ^terms-and-conditions/?$ frontend/pages/legal/terms.php [L,QSA]
+RewriteRule ^faq/?$ frontend/pages/legal/faq.php [L,QSA]
+
+# =============================================
+# ADMIN PAYMENT
+# =============================================
+RewriteRule ^admin/payment/?$ admin/pages/settings/payment-settings.php [L,QSA]
+RewriteRule ^admin/payment-settings/?$ admin/pages/settings/payment-settings.php [L,QSA]
+
+# =====================================================
+# ===== ADMIN RULES =====
+# =====================================================
+RewriteRule ^admin/login/?$ admin/login.php [L]
+RewriteRule ^admin/dashboard/?$ admin/dashboard.php [L]
+RewriteRule ^admin/logout/?$ admin/logout.php [L]
+RewriteRule ^admin/profile/?$ admin/profile.php [L]
+
+RewriteRule ^admin/users/?$ admin/all-users.php [L]
+RewriteRule ^admin/all-users/?$ admin/all-users.php [L]
+RewriteRule ^admin/customers/?$ admin/customers.php [L]
+
+RewriteRule ^admin/settings/?$ admin/pages/settings/index.php [L,QSA]
+RewriteRule ^admin/settings/general/?$ admin/pages/settings/index.php [L,QSA]
+RewriteRule ^admin/footer/?$ admin/pages/settings/footer.php [L,QSA]
+RewriteRule ^admin/settings/payment/?$ admin/pages/settings/payment-settings.php [L,QSA]
+
+RewriteRule ^admin/products/?$ admin/pages/products/index.php [L,QSA]
+RewriteRule ^admin/products/index/?$ admin/pages/products/index.php [L,QSA]
+RewriteRule ^admin/products/add/?$ admin/pages/products/add.php [L,QSA]
+RewriteRule ^admin/products/edit/([0-9]+)/?$ admin/pages/products/edit.php?id=$1 [L,QSA]
+RewriteRule ^admin/products/edit/?$ admin/pages/products/edit.php [L,QSA]
+RewriteRule ^admin/products/detail/([0-9]+)/?$ admin/pages/products/detail.php?id=$1 [L,QSA]
+RewriteRule ^admin/products/detail/?$ admin/pages/products/detail.php [L,QSA]
+RewriteRule ^admin/products/delete/?$ admin/pages/products/delete.php [L,QSA]
+
+RewriteRule ^admin/products/ajax-add-handler\.php$ admin/pages/products/ajax-add-handler.php [L,QSA]
+RewriteRule ^admin/products/upload-handler\.php$ admin/pages/products/upload-handler.php [L,QSA]
+RewriteRule ^admin/products/get_subcategories\.php$ admin/pages/products/get_subcategories.php [L,QSA]
+
+RewriteRule ^admin/brands/?$ admin/pages/brands/index.php [L,QSA]
+RewriteRule ^admin/brands/index/?$ admin/pages/brands/index.php [L,QSA]
+RewriteRule ^admin/brands/add/?$ admin/pages/brands/add.php [L,QSA]
+RewriteRule ^admin/brands/edit/([0-9]+)/?$ admin/pages/brands/edit.php?id=$1 [L,QSA]
+RewriteRule ^admin/brands/edit/?$ admin/pages/brands/edit.php [L,QSA]
+RewriteRule ^admin/brands/detail/([0-9]+)/?$ admin/pages/brands/detail.php?id=$1 [L,QSA]
+RewriteRule ^admin/brands/detail/?$ admin/pages/brands/detail.php [L,QSA]
+
+RewriteRule ^admin/category/?$ admin/category/index.php [L,QSA]
+RewriteRule ^admin/categories/?$ admin/category/index.php [L,QSA]
+
+RewriteRule ^admin/slider/?$ admin/pages/slider/index.php [L,QSA]
+RewriteRule ^admin/slider/add/?$ admin/pages/slider/add.php [L,QSA]
+RewriteRule ^admin/slider/edit/([0-9]+)/?$ admin/pages/slider/edit.php?id=$1 [L,QSA]
+RewriteRule ^admin/slider/edit/?$ admin/pages/slider/edit.php [L,QSA]
+
+RewriteRule ^admin/about/?$ admin/pages/about/index.php [L,QSA]
+RewriteRule ^admin/locations/?$ admin/pages/locations/index.php [L,QSA]
+RewriteRule ^admin/locations/edit/([0-9]+)/?$ admin/pages/locations/edit.php?id=$1 [L,QSA]
+RewriteRule ^admin/locations/edit/?$ admin/pages/locations/edit.php [L,QSA]
+RewriteRule ^admin/locations/process/?$ admin/pages/locations/edit.php [L,QSA]
+RewriteRule ^admin/features/?$ admin/pages/features/index.php [L,QSA]
+RewriteRule ^admin/contact/?$ admin/pages/contact/index.php [L,QSA]
+
+# =====================================================
+# ===== SEARCH =====
+# =====================================================
+RewriteRule ^search/?$ frontend/pages/user/search.php [L,QSA,NE]
+RewriteRule ^search\.php$ frontend/pages/user/search.php [L,QSA,NE]
+
+# =====================================================
+# ===== USER PAGES =====
+# =====================================================
+RewriteRule ^cart/?$ frontend/pages/user/cart.php [L,QSA]
+RewriteRule ^checkout/?$ frontend/pages/user/checkout.php [L,QSA]
+RewriteRule ^wishlist/?$ frontend/pages/user/wishlist.php [L,QSA]
+RewriteRule ^compare/?$ frontend/pages/user/compare.php [L,QSA]
+RewriteRule ^track-order/?$ frontend/pages/user/track-order.php [L,QSA]
+
+RewriteRule ^order-confirmation/?$ frontend/pages/user/order-confirmation.php [L,QSA]
+
+RewriteRule ^invoice\.php$ frontend/pages/user/invoice.php [L,QSA]
+RewriteRule ^invoice/?$ frontend/pages/user/invoice.php [L,QSA]
+RewriteRule ^invoice/([A-Za-z0-9\-]+)/?$ frontend/pages/user/invoice.php?order=$1 [L,QSA]
+RewriteRule ^order-invoice/?$ frontend/pages/user/invoice.php [L,QSA]
+RewriteRule ^print-invoice/?$ frontend/pages/user/invoice.php [L,QSA]
+
+# =====================================================
+# ===== FRONTEND PAGES =====
+# =====================================================
+RewriteRule ^$ frontend/pages/index.php [L]
+RewriteRule ^about/?$ frontend/pages/about/index.php [L]
+RewriteRule ^about-us/?$ frontend/pages/about/index.php [L]
+RewriteRule ^contact/?$ frontend/pages/contact/index.php [L]
+RewriteRule ^contact-us/?$ frontend/pages/contact/index.php [L]
+RewriteRule ^brands/?$ frontend/pages/brands/index.php [L]
+
+RewriteRule ^shop/?$ frontend/pages/shop/index.php [L,QSA]
+RewriteRule ^shop/([a-z0-9-]+)/?$ frontend/pages/shop/index.php?category=$1 [L,QSA]
+RewriteRule ^shop/search/([^/]+)/?$ frontend/pages/shop/index.php?search=$1 [L,QSA,NE]
+
+RewriteRule ^airpods/?$ frontend/pages/airpods/index.php [L]
+RewriteRule ^combo/?$ frontend/pages/combo/index.php [L]
+RewriteRule ^neckband/?$ frontend/pages/neckband/index.php [L]
+RewriteRule ^speaker/?$ frontend/pages/speaker/index.php [L]
+RewriteRule ^power-bank/?$ frontend/pages/power-bank/index.php [L]
+RewriteRule ^watch/?$ frontend/pages/watch/index.php [L]
+RewriteRule ^fan/?$ frontend/pages/fan/index.php [L]
+RewriteRule ^home-decor/?$ frontend/pages/home-decor/index.php [L]
+
+# =====================================================
+# ===== অন্যান্য .php এক্সটেনশন ছাড়া URL =====
+# =====================================================
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^\.]+)$ $1.php [L]
+
+# =====================================================
+# ===== DIRECTORY LISTING =====
+# =====================================================
+Options -Indexes
+
+# =====================================================
+# ===== CACHE =====
+# =====================================================
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+
+# =====================================================
+# ===== GZIP =====
+# =====================================================
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/x-javascript application/json
+</IfModule>
+
+# =====================================================
+# ===== PHP HANDLER =====
+# =====================================================
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81___lsphp .php .php8 .phtml
+</IfModule>
+
+# php -- BEGIN cPanel-generated handler
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php81” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
