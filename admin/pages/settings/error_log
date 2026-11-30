@@ -1,0 +1,4 @@
+[01-Oct-2026 19:23:24 UTC] PHP Warning:  Undefined array key "footer_text" in /home/youthits/v2.techpinik.com/admin/pages/settings/index.php on line 97
+[01-Oct-2026 19:23:24 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/v2.techpinik.com/admin/pages/settings/index.php on line 97
+[01-Oct-2026 19:25:39 UTC] PHP Warning:  Undefined array key "footer_text" in /home/youthits/v2.techpinik.com/admin/pages/settings/index.php on line 97
+[01-Oct-2026 19:25:39 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/v2.techpinik.com/admin/pages/settings/index.php on line 97

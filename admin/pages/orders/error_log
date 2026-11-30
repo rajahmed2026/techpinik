@@ -1,0 +1,112 @@
+[08-Oct-2026 23:12:52 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.orders' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:85
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(85): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(300): getStats()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 85
+[08-Oct-2026 17:12:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.orders' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:49
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(49): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(111): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 49
+[08-Oct-2026 17:12:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.orders' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:49
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(49): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(111): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 49
+[08-Oct-2026 23:12:55 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.orders' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:85
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(85): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(300): getStats()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 85
+[08-Oct-2026 23:12:55 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.orders' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:85
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(85): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(300): getStats()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 85
+[08-Oct-2026 23:12:57 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.orders' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:85
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(85): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(300): getStats()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 85
+[08-Oct-2026 23:15:16 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.order_items' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:56
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(56): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(322): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 56
+[08-Oct-2026 23:15:20 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.order_items' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:56
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(56): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(322): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 56
+[08-Oct-2026 23:15:23 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.order_items' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:56
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(56): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(322): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 56
+[08-Oct-2026 23:15:25 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.order_items' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:56
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(56): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(322): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 56
+[08-Oct-2026 23:15:32 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.order_items' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:56
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(56): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(322): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 56
+[08-Oct-2026 23:15:42 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'youthits_v2.order_items' doesn't exist in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php:56
+Stack trace:
+#0 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(56): mysqli->query()
+#1 /home/youthits/v2.techpinik.com/admin/pages/orders/index.php(322): fetchOrders()
+#2 {main}
+  thrown in /home/youthits/v2.techpinik.com/admin/pages/orders/index.php on line 56
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 809
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Warning:  Undefined array key "district_name" in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823
+[27-Oct-2026 22:47:42 Asia/Dhaka] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/youthits/techpinik.com/admin/pages/orders/index.php on line 823

@@ -1,0 +1,8 @@
+[25-Nov-2026 01:39:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home/youthits/techpinik.com/config/config.php:59
+Stack trace:
+#0 /home/youthits/techpinik.com/config/config.php(59): mysqli->__construct()
+#1 /home/youthits/techpinik.com/frontend/includes/visitor-tracker.php(37): getDB()
+#2 /home/youthits/techpinik.com/config/config.php(146): include_once('/home/youthits/...')
+#3 /home/youthits/techpinik.com/api/meta-capi-event.php(22): require_once('/home/youthits/...')
+#4 {main}
+  thrown in /home/youthits/techpinik.com/config/config.php on line 59
