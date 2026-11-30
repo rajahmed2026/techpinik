@@ -1,0 +1,250 @@
+/* ============================================
+   মোবাইল রেসপন্সিভ ফিক্স - শুধু CSS
+   ডেস্কটপের কোনো পরিবর্তন হবে না
+   ============================================ */
+
+/* 768px এর নিচে (ট্যাবলেট ও মোবাইল) */
+@media (max-width: 768px) {
+    
+    /* ========== ১. টপবার সম্পূর্ণ লুকান ========== */
+    .topbar-mobile-hide, 
+    div[style*="background: #f0f2f5"],
+    .topbar,
+    .top-bar {
+        display: none !important;
+    }
+    
+    /* ========== ২. হেডার এলাকা রিঅর্গানাইজ ========== */
+    .middle-header .row {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        position: relative !important;
+    }
+    
+    /* লোগোকে মাঝখানে নিয়ে যান */
+    .middle-header .col-md-3:first-child {
+        order: 2 !important;
+        width: 60% !important;
+        text-align: center !important;
+    }
+    
+    /* হেডার আইকন (Login, Register, Wishlist, Cart) বাম পাশে */
+    .middle-header .col-md-3:last-child {
+        order: 1 !important;
+        width: 20% !important;
+    }
+    
+    /* সার্চ বক্স ডান পাশে */
+    .middle-header .col-md-6 {
+        order: 3 !important;
+        width: 20% !important;
+    }
+    
+    /* হেডার আইকন স্টাইলিং */
+    .header-icons {
+        display: flex !important;
+        gap: 8px !important;
+        justify-content: flex-start !important;
+    }
+    
+    .icon-item span {
+        display: none !important;  /* টেক্সট লুকান (শুধু আইকন দেখাবে) */
+    }
+    
+    .icon-item i {
+        font-size: 20px !important;
+        margin: 0 !important;
+    }
+    
+    /* লোগো সাইজ */
+    .logo img {
+        max-height: 35px !important;
+    }
+    
+    /* ========== ৩. সার্চ বক্স রূপান্তর ========== */
+    .search-box {
+        position: relative !important;
+    }
+    
+    .search-box form {
+        border-radius: 40px !important;
+        background: #f0f2f5 !important;
+        border: none !important;
+    }
+    
+    .search-box input {
+        padding: 8px 12px !important;
+        font-size: 12px !important;
+        background: #f0f2f5 !important;
+    }
+    
+    .search-box button span,
+    .search-box button {
+        font-size: 0 !important;
+        padding: 0 12px !important;
+    }
+    
+    .search-box button i {
+        font-size: 14px !important;
+        margin: 0 !important;
+    }
+    
+    /* সার্চ বক্সের টেক্সট "Search" লুকান */
+    .search-box button {
+        text-indent: -9999px !important;
+        position: relative !important;
+    }
+    
+    .search-box button i {
+        text-indent: 0 !important;
+        position: absolute !important;
+        left: 50% !important;
+        top: 50% !important;
+        transform: translate(-50%, -50%) !important;
+    }
+    
+    /* ========== ৪. ন্যাভবার - স্ক্রোলেবল করে দিন ========== */
+    .tech-navbar {
+        position: relative !important;
+    }
+    
+    .tech-nav-container {
+        padding: 0 10px !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+    }
+    
+    .tech-nav-menu {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: flex-start !important;
+        gap: 2px !important;
+        min-width: max-content !important;
+    }
+    
+    .tech-nav-link {
+        padding: 8px 10px !important;
+        font-size: 10px !important;
+        white-space: nowrap !important;
+    }
+    
+    /* ড্রপডাউন অ্যারো ছোট করুন */
+    .dropdown-arrow {
+        font-size: 7px !important;
+        margin-left: 2px !important;
+    }
+    
+    /* ========== ৫. কন্টেইনার প্যাডিং অ্যাডজাস্ট ========== */
+    .middle-header .container,
+    .tech-nav-container,
+    .hero-slider-container,
+    .footer-container {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+    
+    /* ========== ৬. স্লাইডার উচ্চতা কমিয়ে দিন ========== */
+    .carousel-item {
+        height: 180px !important;
+    }
+    
+    .carousel-caption-custom h2 {
+        font-size: 14px !important;
+        margin-bottom: 2px !important;
+    }
+    
+    .carousel-caption-custom p {
+        font-size: 10px !important;
+        margin-bottom: 4px !important;
+    }
+    
+    .slider-btn {
+        padding: 3px 12px !important;
+        font-size: 9px !important;
+    }
+    
+    /* ========== ৭. ফুটার গ্রিড এক কলামে ========== */
+    .footer-grid {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    .footer-title {
+        font-size: 14px !important;
+        margin-bottom: 10px !important;
+    }
+    
+    /* ========== ৮. ফ্লোটিং বাটন অ্যাডজাস্ট ========== */
+    .whatsapp-float {
+        width: 35px !important;
+        height: 35px !important;
+        font-size: 20px !important;
+        bottom: 15px !important;
+        left: 15px !important;
+    }
+    
+    .scroll-top-btn {
+        width: 35px !important;
+        height: 35px !important;
+        font-size: 18px !important;
+        bottom: 15px !important;
+        right: 15px !important;
+    }
+    
+    /* টুলটিপ লুকান */
+    .whatsapp-tooltip,
+    .scroll-tooltip {
+        display: none !important;
+    }
+}
+
+/* 480px এর নিচে (ছোট মোবাইল) */
+@media (max-width: 480px) {
+    
+    /* হেডার আইকনের মধ্যে গ্যাপ কমিয়ে দিন */
+    .header-icons {
+        gap: 5px !important;
+    }
+    
+    .icon-item i {
+        font-size: 16px !important;
+    }
+    
+    /* সার্চ বক্স আরও ছোট */
+    .search-box input {
+        padding: 6px 8px !important;
+        font-size: 11px !important;
+    }
+    
+    /* স্লাইডারের ক্যাপশন লুকান */
+    .carousel-caption-custom {
+        display: none !important;
+    }
+    
+    .carousel-item {
+        height: 140px !important;
+    }
+    
+    /* ন্যাভ লিংক আরও ছোট */
+    .tech-nav-link {
+        padding: 6px 8px !important;
+        font-size: 9px !important;
+    }
+}
+
+/* 769px থেকে 992px (ট্যাবলেট) */
+@media (min-width: 769px) and (max-width: 992px) {
+    .middle-header .container,
+    .tech-nav-container,
+    .hero-slider-container,
+    .footer-container {
+        padding-left: 30px !important;
+        padding-right: 30px !important;
+    }
+    
+    .tech-nav-link {
+        padding: 8px 10px !important;
+        font-size: 10px !important;
+    }
+}
